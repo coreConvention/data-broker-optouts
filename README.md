@@ -407,6 +407,7 @@ Data broker opt-outs are backed by strong legal frameworks:
 
 - [Privacy Rights Clearinghouse Data Broker Database](https://privacyrights.org/data-brokers) - 750+ data brokers
 - [Big-Ass-Data-Broker-Opt-Out-List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List) - Comprehensive guide
+- [f*ck data brokers](https://databrokers.dev/) - Local open-source request generation and tracking for broader broker coverage; it does not scan for listings or prove deletion
 - [Consumer Reports: Data Defense (2024)](https://innovation.consumerreports.org/new-report-data-defense-evaluating-people-search-site-removal-services/) - Manual opt-outs vs. paid removal services
 - [California DROP](https://privacy.ca.gov/drop/) - One deletion request to every registered data broker (California residents)
 - [EFF Surveillance Self-Defense](https://ssd.eff.org/) - Digital privacy best practices
